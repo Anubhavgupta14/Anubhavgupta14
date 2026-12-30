@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m Anubhav Gupta 👋</h1>
 <p align="center">
-  <strong>Full Stack Developer</strong> · AI &amp; Automation · Pune, India
+  <strong>SDE</strong> · AI · Pune, India
 </p>
 <p align="center">
   <a href="https://www.gowithcodes.tech">Portfolio</a> ·
