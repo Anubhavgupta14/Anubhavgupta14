@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m Anubhav Gupta 👋</h1>
 <p align="center">
-  <strong>Full Stack Developer at iThrive</strong> · Pune, India
+  <strong>SDE</strong> · Pune, India
 </p>
 <p align="center">
   <a href="https://www.gowithcodes.tech">Portfolio</a> ·
