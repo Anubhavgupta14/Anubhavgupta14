@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m Anubhav Gupta 👋</h1>
 <p align="center">
-  <strong>SDE</strong> · Pune, India
+  <strong>Full Stack Developer</strong> · AI &amp; Automation · Pune, India
 </p>
 <p align="center">
   <a href="https://www.gowithcodes.tech">Portfolio</a> ·
@@ -9,32 +9,28 @@
   <a href="https://www.codechef.com/users/anubhavgu14">CodeChef</a>
 </p>
 
-I’m the lead engineer on **iThriveOS**. I use Next.js, Python, and Supabase to build tools for healthcare practitioners. One of them reads blood test PDFs, extracts biomarkers, and uses each client’s health history to draft a personalized protocol. It cut practitioner review time from **5–6 hours to 5 minutes**.
+I build web apps, AI tools, and automations that take repetitive work off people’s hands. I work across the stack, from designing the database and APIs to building the interface and deploying the app.
 
-## What I’ve built at iThrive
+I especially like building tools that let people stay in control. One example is a browser agent I built that lets you watch it work live, take over the mouse and keyboard, and hand control back when you’re ready.
 
-| Project | What it does |
-| --- | --- |
-| **Lab booking** | Connects multiple pathology labs so staff can check coverage by PIN code, book blood tests, and track orders in one place. |
-| **iThrive Task** | Replaced ClickUp across the company with a task manager that handles recurring work, payment approvals, and invoice generation. |
-| **HR and hiring** | Brings biometric attendance, payroll, leave, and applicant tracking into one app, with job posting to LinkedIn and Indeed. |
-| **iThrive Academy** | Automates student enrollment, class scheduling, and lecture uploads, saving **₹40,000+ per month** in operating costs. |
+## What I can help with
 
-## Earlier work
-
-At **Pinewheel Labs**, I built a browser agent with LangGraph and Playwright. You can watch it work over WebRTC with less than a second of delay, take over the mouse and keyboard, and hand control back when you’re done.
-
-At **Zerror Studios**, I built frontend modules for *The Hollywood Reporter India* and *Esquire India* and cut CMS load times by **15%**.
+- **Build a web product from scratch.** I develop customer portals, booking systems, and content-driven websites with features like subscriptions and online payments.
+- **Turn documents into usable data.** I build tools that extract information from PDFs, search related records, and draft summaries for people to review.
+- **Connect apps and automate routine work.** I use APIs, webhooks, and scheduled jobs to handle tasks like enrolling students, scheduling classes, and uploading recordings.
+- **Build internal tools for teams.** I create dashboards, hiring pipelines, and approval workflows with permissions for each role.
+- **Deploy and improve existing apps.** I set up cloud deployments, automate releases, and speed up slow pages by reducing unnecessary API calls and rendering work.
 
 ## Tools I use
 
 - **Languages** · TypeScript, JavaScript, Python, C++, SQL
 - **Web** · Next.js, React, Tailwind CSS, Node.js, Express, FastAPI
-- **AI and automation** · LangChain, LangGraph, LangSmith, Playwright
+- **AI and automation** · LangChain, LangGraph, LangSmith, Playwright, WebRTC
 - **Data and CMS** · PostgreSQL, Supabase, MongoDB, MySQL, Strapi
-- **Infrastructure** · Google Cloud Run, AWS, Cloudflare Workers, Docker, Kubernetes
+- **Infrastructure** · Google Cloud Run, AWS, Cloudflare Workers, Docker, Kubernetes, CI/CD
 
-## Open source, competitions, and education
+<details>
+<summary><strong>Open source, competitive programming, and education</strong></summary>
 
 - Placed **19th out of 2,000+** in Social Summer of Code and mentored contributors at SWOC 3.0.
 - Ranked **156th globally** in CodeChef Starters 74 and **331st** in Starters 78. Solved **250+ problems** on LeetCode.
@@ -42,7 +38,14 @@ At **Zerror Studios**, I built frontend modules for *The Hollywood Reporter Indi
 
 I graduated from **Madan Mohan Malaviya University of Technology, Gorakhpur** in 2025 with a B.Tech. (Hons.) in Information Technology.
 
+</details>
+
 <details>
+<summary><strong>Earlier projects and more links</strong></summary>
+
+- [Go With Weather](https://gowithweather.vercel.app) · Real-time weather monitoring
+- [Design Engg](https://dsign-engg.vercel.app/)
+- [Smile Foundation](https://anubhavgupta14.github.io/Smile-Foundation/) · Donation portal
 
 [HackerRank](https://www.hackerrank.com/anubhavgu2002) · [Instagram](https://www.instagram.com/anubhavgupta8083) · [Buy me a coffee](https://www.buymeacoffee.com/anubhavgu2p)
 
