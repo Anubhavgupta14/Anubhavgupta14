@@ -3,7 +3,7 @@
   <strong>SDE</strong> · AI · Pune, India
 </p>
 <p align="center">
-  <a href="https://www.gowithcodes.tech">Portfolio</a> ·
+  <a href="https://gowithcode.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/anubhavgupta14">LinkedIn</a> ·
   <a href="https://leetcode.com/u/Anubhavgupta14/">LeetCode</a> ·
   <a href="https://www.codechef.com/users/anubhavgu14">CodeChef</a>
